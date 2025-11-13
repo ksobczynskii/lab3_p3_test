@@ -1,0 +1,15 @@
+/Users/kosteks/P3/L3_test/L3_test/bin/Debug/net9.0/L3_test
+/Users/kosteks/P3/L3_test/L3_test/bin/Debug/net9.0/L3_test.deps.json
+/Users/kosteks/P3/L3_test/L3_test/bin/Debug/net9.0/L3_test.runtimeconfig.json
+/Users/kosteks/P3/L3_test/L3_test/bin/Debug/net9.0/L3_test.dll
+/Users/kosteks/P3/L3_test/L3_test/bin/Debug/net9.0/L3_test.pdb
+/Users/kosteks/P3/L3_test/L3_test/obj/Debug/net9.0/L3_test.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kosteks/P3/L3_test/L3_test/obj/Debug/net9.0/L3_test.AssemblyInfoInputs.cache
+/Users/kosteks/P3/L3_test/L3_test/obj/Debug/net9.0/L3_test.AssemblyInfo.cs
+/Users/kosteks/P3/L3_test/L3_test/obj/Debug/net9.0/L3_test.csproj.CoreCompileInputs.cache
+/Users/kosteks/P3/L3_test/L3_test/obj/Debug/net9.0/L3_test.sourcelink.json
+/Users/kosteks/P3/L3_test/L3_test/obj/Debug/net9.0/L3_test.dll
+/Users/kosteks/P3/L3_test/L3_test/obj/Debug/net9.0/refint/L3_test.dll
+/Users/kosteks/P3/L3_test/L3_test/obj/Debug/net9.0/L3_test.pdb
+/Users/kosteks/P3/L3_test/L3_test/obj/Debug/net9.0/L3_test.genruntimeconfig.cache
+/Users/kosteks/P3/L3_test/L3_test/obj/Debug/net9.0/ref/L3_test.dll
